@@ -4,7 +4,7 @@
 
 ### Build. Break. Understand. Repeat.
 
-**An independent software lab** — developer tools, Android systems, reverse-engineering infrastructure, and whatever else the next problem demands.
+**An independent software lab** — developer tools, Android systems, reverse-engineering infrastructure, and the odd experiment.
 
 ![Public repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2Fboy-offi9-inc&query=%24.public_repos&label=public%20repos&style=flat-square&color=111111)
 ![Followers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2Fboy-offi9-inc&query=%24.followers&label=followers&style=flat-square&color=111111)
@@ -26,7 +26,7 @@
 </tr>
 </table>
 
-*No fixed stack. The problem picks the tools — and the toolkit grows with it.*
+*No fixed stack. The problem picks the tools.*
 
 <br>
 
@@ -46,9 +46,7 @@
 
 ## ⌗ The work
 
-Projects live in the [repositories](https://github.com/orgs/boy-offi9-inc/repositories) — each one self-documenting, tested, and maintained on its own terms.
-
-The lab doesn't sit still: new problems in, new repos out. What you see today is a snapshot, not the map.
+Projects live in the [repositories](https://github.com/orgs/boy-offi9-inc/repositories) — each one self-documenting, tested, and maintained on its own terms. New problems in, new repos out.
 
 </div>
 
@@ -70,6 +68,6 @@ The lab is open to collaborators. If a repo here is useful to you — or you wan
 
 <code>Understand → Build → Break → Improve → Repeat</code>
 
-<sub>Built independently. Open where it makes sense.</sub>
+<sub>All repos MIT unless stated otherwise.</sub>
 
 </div>
